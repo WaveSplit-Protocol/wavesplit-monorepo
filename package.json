@@ -1,0 +1,19 @@
+{
+  "name": "wavesplit-monorepo",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "contracts:build": "cargo build --workspace",
+    "contracts:test": "cargo test --workspace"
+  },
+  "devDependencies": {
+    "turbo": "2.3.3"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=20"
+  }
+}
